@@ -12,4 +12,4 @@ _uuyuyu_
 1. > uuuuu> 
 ***
 
-[uuu](localhost:8080)
+[uuu](http://localhost:8080)
