@@ -1,4 +1,3 @@
-# Attributes
 This is the list of all jop attributes available into pages
 
 Name|Description|Nested attributes
