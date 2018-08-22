@@ -1,3 +1,6 @@
+# Attributes
+This is the list of all jop attributes available into pages
+
 Name|Description|Nested attributes
 ----|-----------|-----------------
 [jop_id](jop_id-attribute) | basic identifier jop block. It's possible to omit if some other attribute is present|
