@@ -1,0 +1,8 @@
+# jop_include
+
+Attribute to include a page inside block, the page can be only a file on the same contex root, not result page from servlet. The page content is rendered and compiled before included inside block. 
+
+The page path is relative to page parent path and if you use absolute path (start with /) will be referenced to context root
+
+**example:**<br>
+* `<div jop_include="`_page path name_`">...</div>` at runtime inside the block will be placed the content of page:<br>`<div ...">html contents in page</div>`<br>
