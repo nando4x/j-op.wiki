@@ -9,7 +9,8 @@ This attribute can have some nested attribute: jop_var and jop_status.
 
 **example:**<br>
 * `<div jop_repeater="java{return $bean.getArray();}" jop_var="(java.lang.String)var1" jop_status="status"><div><jbean>{return status.index;}</jbean> - <jbean>{return var1;}</jbean></div></div>` the runtime result will be:<br>`<div jop_id="[page name].1#1"><div>0 - first</div><div>1 - second</div></div>`<br><br>In this example the bean is this the java class<br>
-```public class MyClass {
+```
+public class MyClass {
 	String data[] = {"first","second"};
 	public String[] getArray() {
 		return this.data;

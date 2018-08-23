@@ -6,7 +6,10 @@ The page path is relative to page parent path and if you use absolute path (star
 
 Inside the block it's possible to specify some parameters whit the `param` tag like this:
 * `<param name="`_name of parameter_`">`_value of parameter_`</param>`
-
+This parameters can be read in the expression of included page using object ```appContext
+```
+with method ```getParameterAsString
+```
 
 **example:**<br>
 * `<div jop_include="`_page path name_`">...</div>` at runtime inside the block will be placed the content of page:<br>`<div ...">html contents in page</div>`<br>
