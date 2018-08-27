@@ -1,3 +1,3 @@
 
-[Attributes](attributes_list)<br>
+[Attributes](Attributes)<br>
 The first step to start with Jop framework

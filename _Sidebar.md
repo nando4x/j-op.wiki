@@ -4,6 +4,6 @@
      * [Widget](widget)
 * [Getting Starting](starting)
 * [References](references)
-     * [Attributes](attributes_list)
+     * [Attributes](Attributes)
      * [Widgets](widget_list)
      
