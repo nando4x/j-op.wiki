@@ -1,0 +1,33 @@
+This is a diagram of Jop components
+
+![Image of components](images/Components.png)
+
+
+# Page
+The page is a normal html page that contains one or more blocks.
+
+In this pages can be include all native javascript library with:<br>
+<br>
+`<script jop_head="true"/>`<br>
+<br>
+when page is rendered will be substitute with all scripts necessary
+
+# Block
+The blocks are essential part of an Jop application, basically are html blocks with a specific attributes that start with jop_ prefix ([here complete list of attributes](Attributes)).<br>
+<br>
+	`<div jop_id>`<br>
+	`contents of block`<br>
+	`</div>`<br>
+Blocks are identified by [jop_id](jop_id-attribute) attribute that can be explicit or implicit if there is another jop attribute
+
+The block can have also nested blocks
+
+The block attribute can contain java expression that follow this syntax:
+
+	`java{`java code`}`
+
+where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return**
+
+After the page is rendered each block can be rendered again by ajax request 
+  
+# Expression
