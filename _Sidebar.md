@@ -2,8 +2,8 @@
      * [Page, block, expression, bean](components)
      * [Expression context](exp_context)
      * [Widget](widget)
-* [Getting Starting](starting)
-* [References](references)
+* [Getting Starting](Starting)
+* [References](References)
      * [Attributes](Attributes)
-     * [Widgets](widget_list)
+     * [Widgets](Widgets)
      
