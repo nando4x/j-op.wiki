@@ -31,7 +31,7 @@ where java code can be multiple instructions, every one have to terminate with *
 After the page is rendered each block can be rendered again by ajax request 
   
 # Expression
-Inside the block can be the expressions that consist in a particular tag with inside java code:
+Inside the block can be the expressions that consist in a particular tag `jexp` with inside java code:
 
 	<jexp>{java code}</jexp>
 
