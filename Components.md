@@ -22,12 +22,17 @@ Blocks are identified by [jop_id](jop_id-attribute) attribute that can be explic
 
 The block can have also nested blocks
 
-The block attribute can contain java expression that follow this syntax:
+The block attributes can contain java expression that follow this syntax:
 
-	`java{`java code`}`
+	java{java code}
 
-where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return**
+where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return** with a String type. 
 
 After the page is rendered each block can be rendered again by ajax request 
   
 # Expression
+Inside the block can be the expressions that consist in a particular tag with inside java code:
+
+	<jexp>{java code}</jexp>
+
+where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return** with a String type.

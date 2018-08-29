@@ -7,4 +7,5 @@
 * [References](References)
      * [Attributes](Attributes)
      * [Widgets](Widgets)
+     * [JavaScript libraries](javascript-libraries)
      
