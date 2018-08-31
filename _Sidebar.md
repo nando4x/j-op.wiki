@@ -1,7 +1,7 @@
 * [Introduction and architecture](Introduction)
      * [Page, block, expression, bean](components)
      	* [Lifecycle](lifecycle)
-     * [Expression context](Expression-Contex)
+     * [Expression context](Expression-Context)
      * [Widget](widget)
 * [Getting Starting](Starting)
 * [References](References)

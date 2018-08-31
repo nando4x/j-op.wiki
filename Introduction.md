@@ -5,7 +5,7 @@ The framework permit to put java code (called java expression) directly into htm
 
 One Jop page can be rendered partially by ajax
 
-The main components of Jop are [Page, block, expression](components), the expression have own [Expression context](exp_context)
+The main components of Jop are [Page, block, expression](components), the expression have own [Expression context](Expression-Context)
 
 One page can contains also some complex graphics block called [Widget](widget)
  

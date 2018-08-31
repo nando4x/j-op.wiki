@@ -4,13 +4,13 @@ A Jop application lifecycle can be explain with this diagram:
   <img src="images/AppPhases.png">
 </p>
 
-##Handle Request phase
+## Handle Request phase
 In this phase when some page request arrive it's processed by dispatcher
 
-##Page searching phase
+## Page searching phase
 The dispatcher process request at first search the requested page to check if already parsed and compiled, if found it render page otherwise parse and compile it  
 
-##Page parsing phase
+## Page parsing phase
 If the page is not yet parsed the framework read the page file and parse it from top to bottom searching the blocks, for each block it execute this sequential steps
 
 * it read DOM element attributes of the block and compile the expressions if present
