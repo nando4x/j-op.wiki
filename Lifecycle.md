@@ -1,6 +1,11 @@
 A Jop application lifecycle can be explain with this diagram:
 
-<center>![Image of lifecycle](images/AppPhases.png)</center>
+![Image of lifecycle](images/AppPhases.png#center)
+
+img[src*='#center'] { 
+    display: block;
+    margin: auto;
+}
 
 ##Handle Request phase
 In this phase when some page request arrive it's processed by dispatcher
