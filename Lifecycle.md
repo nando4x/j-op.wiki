@@ -19,27 +19,27 @@ If the page is not yet parsed the framework read the page file and parse it from
 
 When parsing and compiling finished, the page, all block, attributes and other data structures are tagged as parsed and cached on runtime memory.
 
-##Page action phase
+## Page action phase
 This is the phase of submission form, when a request corresponds to a form submission request the dispatcher get all form data and execute the expressions attached to every [onAction](jop-onaction-attribute) attribute, then it execute expressions for every form control that correspond to the form data
 
-##Page rendering phase
+## Page rendering phase
 In this phase get all blocks previously parsed from top to bottom and it execute relative expressions, it render for every DOM element with expression and if a nested block executes this phase for it. Then executes the attribute expressions and render them.
 Finally the dispatcher return page rendered
 
-#Block ajax lifecycle
+# Block ajax lifecycle
 When receives a single block ajax request this is the lifecycle 
  
 <p align="center">
   <img src="images/BlockPhases.png">
 </p>
 
-##Block ajax request
+## Block ajax request
 In this phase when some block request arrive it's processed by dispatcher
 
-##Block action phase
+## Block action phase
 This phase is similar to page's phase but relative only to block and its nested blocks 
 
-##Block rendering phase
+## Block rendering phase
 This phase is similar to page's phase but relative only to block and its nested blocks.
 Finally the dispatcher return block rendered 
  
