@@ -13,4 +13,5 @@ In the expression code is available this objects:
 	...
 }
 ```
-* run time variables referenceable by the name. The run time variables are create by attribute jop\_var (for example see [repeater](jop_repeater-attribute) attribute)
+* run time variables referenceable by the name. The run time variables are create by attribute jop\_var (for example see [repeater](jop_repeater-attribute) attribute), follow this example:
+`<div jop_repeater='java{return ["string1","string2"];}' jop_var="(java.lang.String)var1"><jexp>{ return var1;}</jexp></div>` 
