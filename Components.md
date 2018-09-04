@@ -1,6 +1,9 @@
 This is a diagram of Jop components
 
-![Image of components](images/Components.png)
+<p align="center">
+  <img src="images/Components.png"/>
+  <p align="center">components schema</p>
+</p>
 
 
 # Page
