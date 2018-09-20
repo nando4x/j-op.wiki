@@ -10,5 +10,5 @@ This parameters can be read in the expression of included page using object `app
 
 **example:**<br>
 * `<div jop_include="`_page path name_`"><param name="par1">html</param></div>` at runtime inside the block will be placed the content of page:<br>`<div ..."><div>test page with param: html</div></div>`<br> with this page:<br>
- `<div jop_id>test page with param: <jbean>{return appContext.getParameterAsString("par1");}</jbean></div>`
+ `<div jop_id>test page with param: <jexp>{return appContext.getParameterAsString("par1");}</jexp></div>`
 
