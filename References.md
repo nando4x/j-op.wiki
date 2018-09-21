@@ -1,3 +1,6 @@
 
 [Attributes](Attributes)<br>
-The first step to start with Jop framework
+List of attributes usable in html page
+
+[Ajax parameters](Ajaxparams)<br>
+List of all possible parameters in ajax request 
