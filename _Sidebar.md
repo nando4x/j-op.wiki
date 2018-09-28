@@ -1,11 +1,12 @@
 * [Introduction and architecture](Introduction)
      * [Page, block, expression, bean](components)
      	* [Lifecycle](lifecycle)
+     	* [Bean monitor](bean-monitor)
      * [Expression context](Expression-Context)
      * [Widget](widget)
 * [Getting Starting](Starting)
 * [References](References)
      * [Attributes](Attributes)
-     * [Widgets](Widgets)
+     * [BuiltIn Widgets](widgets-builtin)
      * [JavaScript libraries](javascript-libraries)
      

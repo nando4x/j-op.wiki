@@ -41,5 +41,5 @@ This phase is similar to page's phase but relative only to block and its nested 
 
 ## Block rendering phase
 This phase is similar to page's phase but relative only to block and its nested blocks.
-Finally the dispatcher return block rendered 
+Finally the dispatcher return block rendered and also render and return every block that reference those bean called in action phase, or some other application phase, that has monitor activated ([Bean monitor](bean-monitor))  
  

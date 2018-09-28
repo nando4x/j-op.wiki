@@ -38,4 +38,8 @@ Inside the block can be the expressions that consist in a particular tag `jexp` 
 
 	<jexp>{java code}</jexp>
 
-where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return** with a String type.
+where java code can be multiple instructions, every one have to terminate with **;** and the last instruction have to be **return** with a String type. Some jop attributes require java expressions that return a specific type (like [jop_rendered](jop_rendered-attribute), [jop_repeater](jop_repeater-attribute))
+
+
+# Bean
+Beans are normal java bean object that can be referenced inside expression and they can be monitored too intercept when are called. 
