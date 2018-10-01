@@ -1,12 +1,12 @@
 This widget show a combobox to chose an item of selection list, it's composed to an clickable inout that show a list of item selectable, when chosen an item the valur input is set with the value of list item       
 
-Markers:
+Markers:<br>
 Name|Description
 ----|-----------
 wdg_item | html show as accordion title
 
 
-Atributes:
+Atributes:<br>
 Name|Description
 ----|-----------
 jop\_converter | see [jop_converter](jop_converter-attribute)
