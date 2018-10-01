@@ -1,6 +1,5 @@
 This widget show a standard accordion with parametric title and content    
 
-Markers:<br>
 Name|Description
 ----|-----------
 wdg_title | html show as accordion title
