@@ -8,5 +8,6 @@
 * [References](References)
      * [Attributes](Attributes)
      * [BuiltIn Widgets](widgets-builtin)
+     * [Ajax parameters](Ajaxparams)
      * [JavaScript libraries](javascript-libraries)
      
