@@ -8,7 +8,7 @@ This attribute can have some nested attribute: jop\_var and jop\_status.
 * jop\_status: contain the name of instance of class [Repeater.Status](...), this class have index property for `index` of current element and `size` for a total size of array/Collection 
 
 **example:**<br>
-* `<div jop_repeater="java{return $bean.getArray();}" jop_var="(java.lang.String)var1" jop_status="status"><div><jexp>{return status.index;}</jexp> - <jexp>{return var1;}</jexp></div></div>` or `<div jop_repeater="java{return $bean.getArray();}" jop_var="var1" jop_status="status"><div><jexp>{return status.index;}</jexp> - <jexp>{return var1;}</jexp></div></div>` the runtime result will be:<br>`<div jop_id="[page name].1#1"><div>0 - first</div><div>1 - second</div></div>`<br><br>In this example the bean is this the java class<br>
+* `<div jop_repeater="java{return $bean.getArray();}" jop_var="(java.lang.String)var1" jop_status="status"><div><jexp>{return status.index;}</jexp> - <jexp>{return var1;}</jexp></div></div>` or `<div jop_repeater="java{return $bean.getArray();}" jop_var="var1" jop_status="status"><div><jexp>{return status.index;}</jexp> - <jexp>{return var1;}</jexp></div></div>` the runtime result will be:<br>`<div jop_id="[page name].1#1"><div>0 - first</div><div>1 - second</div></div>`<br><br>In this example the bean is this java class<br>
 ```
 public class MyClass {
 	String data[] = {"first","second"};

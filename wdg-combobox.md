@@ -31,7 +31,7 @@ data-value|data attribute for every list item, if present this will be the chose
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<jbean>{return var.value+"-"+(status.getSize()-status.getIndex());}</jbean>`<br>
 &nbsp;&nbsp;&nbsp;`</wdg_item>`<br>
 `</jwdg>`<br>
->In this example the bean is this the java class<br>
+>In this example the bean is this java class<br>
 ```
 public class MyClass {
 	private list clist;
