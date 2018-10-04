@@ -10,4 +10,10 @@ Name|Description|Nested attributes
 [jop_repeater](jop_repeater-attribute) | repeater content of a block|jop_var,jop_status  
 [jop_var](jop_var-attribute) | define variables to use on block expression|  
 
+Special html attribuyes
 
+Name|Description|Nested attributes
+----|-----------|-----------------
+[jop_before](jop_before-attribute) | meaning that a script will be executed before DOM injection|
+[jop_head](jop_head-attribute) | meaning that include all script and css head libraries|
+[jop_force_spinner](jop_force_spinner-attribute) | boolean to force spinner of a block|
