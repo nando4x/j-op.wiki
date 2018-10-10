@@ -8,9 +8,10 @@ Name|Description|Nested attributes
 [jop_onaction](jop_onaction-attribute) | manage form action|
 [jop_rendered](jop_rendered-attribute) | conditional rendering for jop block|
 [jop_repeater](jop_repeater-attribute) | repeater content of a block|jop_var,jop_status  
+[jop_validator](jop_validator-attribute) | define a validator of an expression|  
 [jop_var](jop_var-attribute) | define variables to use on block expression|  
 
-Special html attribuyes
+Special html attributes
 
 Name|Description|Nested attributes
 ----|-----------|-----------------
