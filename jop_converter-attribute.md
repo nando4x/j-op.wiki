@@ -17,7 +17,7 @@ This attribute can have [jop_support_data](jop_support_data-nestattribute.md) at
 	public static class Converter implements com.nandox.jop.core.Converter {
 		@Override
 		public Object asObject(WebAppContext Context, Object Data, String Value) {
-			return Integer.valueOf(Value * ((Integer)Data) );
+			return Integer.valueOf(Value) * ((Integer)Data);
 		}
 		@Override
 		public String asString(WebAppContext Context, Object Data, Object Value) {
