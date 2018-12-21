@@ -1,6 +1,6 @@
 # jop_validator
 
-Attribute for define a validator of an expression, VALID ONLY ON FORM TAGS. This attribute have to contains the class full name (it accept nested class too) of validator implementation. The validator class have to implement [com.nandox.jop.core.Validator](...) interface with method isValidated, when this method is call the form tags value is passed and if it is not considered valid rise the ValidationException return true otherwise (for input conversion) and asString (for output conversion), the input conversion consist in conversion of the value inputed on html element into java object passed on value expression of the same element, the output conversion consist in conversion of object (return from value expression) into string and passed as value attribute of html element.          
+Attribute for define a validator of an expression, APPLY ONLY ON FORM TAGS OF THE BLOCK. This attribute have to contains the class full name (it accept nested class too) of validator implementation. The validator class have to implement [com.nandox.jop.core.Validator](...) interface with method validate, when this method is call the form tags value is passed (if converter is present will be converted value) and if it is not considered valid rise the ValidationException otherwise return nothing.          
 
 This attribute can have [jop_support_data](jop_support_data-nestattribute.md) attribute that contains an expression  that return the data passed as Data argument of method asObject and asString.
 
